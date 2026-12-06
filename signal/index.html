@@ -93,7 +93,7 @@ footer button { font: inherit; background: none; border: 0; color: var(--muted);
     </div>
     <div class="head">
       <h1>Signal</h1>
-      <p class="lede"><b id="l-vis">—</b> people visited. <b id="l-prog">—</b> read a program and <b id="l-out">—</b> reached out.<span id="l-top"> The deepest readers come from <b id="l-ch"></b>.</span></p>
+      <p class="lede"><b id="l-vis">—</b> people visited. <b id="l-case">—</b> read a case study and <b id="l-out">—</b> reached out.<span id="l-top"> The deepest readers come from <b id="l-ch"></b>.</span></p>
     </div>
   </header>
 
@@ -101,52 +101,55 @@ footer button { font: inherit; background: none; border: 0; color: var(--muted);
     <div class="side"><div class="label">01</div><h2>Key figures</h2><p>Unique visitors in the selected period.</p></div>
     <div class="main figs">
       <div class="fig"><span class="num" id="k-vis">—</span><span class="cap">Visitors</span></div>
-      <div class="fig"><span class="num" id="k-prog">—</span><span class="cap">Read a program</span></div>
-      <div class="fig"><span class="num" id="k-out">—</span><span class="cap">Reached out (email, booking or LinkedIn click)</span></div>
-      <div class="fig"><span class="num" id="k-depth">—</span><span class="cap">Depth: share who read a program</span></div>
+      <div class="fig"><span class="num" id="k-case">—</span><span class="cap">Read a case study</span></div>
+      <div class="fig"><span class="num" id="k-contact">—</span><span class="cap">Opened the contact page</span></div>
+      <div class="fig"><span class="num" id="k-out">—</span><span class="cap">Reached out: booked a call, or clicked email, phone or LinkedIn</span></div>
     </div>
   </section>
 
   <section class="grid sec">
     <div class="side"><div class="label">02</div><h2>Who sent them</h2><p>Personal links like addl.co/?ref=name. Thank the sender; follow up with their visitors.</p></div>
     <div class="main">
-      <div class="tw"><table><thead><tr><th>Ref</th><th class="n">Visitors</th><th class="n">Read a program</th><th class="n">Reached out</th><th class="n">Last seen</th></tr></thead><tbody id="t-ref"></tbody></table></div>
+      <div class="tw"><table><thead><tr><th>Ref</th><th class="n">Visitors</th><th class="n">Read a case study</th><th class="n">Reached out</th><th class="n">Last seen</th></tr></thead><tbody id="t-ref"></tbody></table></div>
       <p class="empty" id="e-ref" hidden>No ref links used yet.</p>
     </div>
   </section>
 
   <section class="grid sec">
-    <div class="side"><div class="label">03</div><h2>LinkedIn → intent</h2><p>Visitors per post and how many read a program. Tag posts with utm_campaign to split them.</p></div>
+    <div class="side"><div class="label">03</div><h2>LinkedIn → intent</h2><p>Visitors per post and how many read a case study. Tag posts with utm_campaign to split them.</p></div>
     <div class="main">
       <div class="bars" id="b-li"></div>
-      <div class="key"><span><i style="background:#bbb"></i>Visitors</span><span><i style="background:var(--accent)"></i>Read a program</span></div>
+      <div class="key"><span><i style="background:#bbb"></i>Visitors</span><span><i style="background:var(--accent)"></i>Read a case study</span></div>
       <p class="empty" id="e-li" hidden>No LinkedIn visits yet.</p>
     </div>
   </section>
 
   <section class="grid sec">
-    <div class="side"><div class="label">04</div><h2>Program interest</h2><p>Visitors who opened each program page, and how many reached out.</p></div>
-    <div class="main progs" id="g-prog"></div>
+    <div class="side"><div class="label">04</div><h2>Case studies</h2><p>Which case studies get read, and how many of those readers reached out.</p></div>
+    <div class="main">
+      <div class="tw"><table><thead><tr><th>Case study</th><th class="n">Readers</th><th class="n">Reached out</th></tr></thead><tbody id="t-cs"></tbody></table></div>
+      <p class="empty" id="e-cs" hidden>No case studies read yet.</p>
+    </div>
   </section>
 
   <section class="grid sec">
     <div class="side"><div class="label">05</div><h2>Path to contact</h2><p>Everyone who reached each step, as a share of all who arrived.</p></div>
-    <div class="main"><div class="funnel" id="f-path"></div></div>
+    <div class="main"><div class="funnel" id="f-path"></div><p class="empty" id="ro"></p></div>
   </section>
 
   <section class="grid sec">
-    <div class="side"><div class="label">06</div><h2>Every source</h2><p>Where visitors first came from, ranked by how many read a program.</p></div>
+    <div class="side"><div class="label">06</div><h2>Every source</h2><p>Where visitors first came from, ranked by how many read a case study.</p></div>
     <div class="main">
-      <div class="tw"><table><thead><tr><th>Source</th><th class="n">Visitors</th><th class="n">Read a program</th><th class="n">Depth %</th><th class="n">Reached out</th></tr></thead><tbody id="t-ch"></tbody></table></div>
+      <div class="tw"><table><thead><tr><th>Source</th><th class="n">Visitors</th><th class="n">Read a case study</th><th class="n">Depth %</th><th class="n">Reached out</th></tr></thead><tbody id="t-ch"></tbody></table></div>
       <p class="empty" id="e-ch" hidden>No visits yet.</p>
     </div>
   </section>
 
   <section class="grid sec">
-    <div class="side"><div class="label">07</div><h2>Worth a follow-up</h2><p>The 12 latest visitors who read a program or reached out.</p></div>
+    <div class="side"><div class="label">07</div><h2>Worth a follow-up</h2><p>The 12 latest visitors who read a case study, opened contact or reached out.</p></div>
     <div class="main">
       <div class="tw"><table><thead><tr><th>Visitor</th><th>Source</th><th>Deepest step</th><th class="n">Pages</th><th class="n">Last seen</th></tr></thead><tbody id="t-fu"></tbody></table></div>
-      <p class="empty" id="e-fu" hidden>No one has read a program yet.</p>
+      <p class="empty" id="e-fu" hidden>No one has gone past the homepage yet.</p>
     </div>
   </section>
 
@@ -192,14 +195,17 @@ footer button { font: inherit; background: none; border: 0; color: var(--muted);
   function render(d) {
     var s = d.summary;
     $('l-vis').textContent = $('k-vis').textContent = fmt.format(s.visitors);
-    $('l-prog').textContent = $('k-prog').textContent = fmt.format(s.program_readers);
+    $('l-case').textContent = $('k-case').textContent = fmt.format(s.case_readers);
+    $('k-contact').textContent = fmt.format(s.opened_contact);
     $('l-out').textContent = $('k-out').textContent = fmt.format(s.reached_out);
-    $('k-depth').textContent = s.depth_pct + '%';
+    var labels = { booked: 'booked a call', email: 'email', phone: 'phone', linkedin: 'LinkedIn', booking: 'booking link' };
+    $('ro').textContent = d.reachouts.length ? 'How they reached out: ' + d.reachouts.map(function (r) { return (labels[r.kind] || r.kind) + ' ' + r.n; }).join(' · ') : '';
     var top = d.channels[0];
     $('l-top').hidden = !top || !top.went_deep;
     if (top) $('l-ch').textContent = top.channel;
 
-    table('t-ref', 'e-ref', d.referrers, ['ref', 'visitors', 'read_program', 'reached_out', 'last_seen'], 'ref');
+    table('t-ref', 'e-ref', d.referrers, ['ref', 'visitors', 'read_case', 'reached_out', 'last_seen'], 'ref');
+    table('t-cs', 'e-cs', d.casestudies, ['slug', 'readers', 'reached_out'], 'slug');
     table('t-ch', 'e-ch', d.channels, ['channel', 'visitors', 'went_deep', 'deep_pct', 'reached_out'], 'channel');
     table('t-fu', 'e-fu', d.followup, ['visitor', 'source', 'deepest_step', 'pages', 'last_seen'], 'deepest_step');
 
@@ -209,15 +215,8 @@ footer button { font: inherit; background: none; border: 0; color: var(--muted);
       var row = el('div', 'row'), tr = el('div', 'track'), a = el('div', 'fill all'), g = el('div', 'fill');
       a.style.width = (100 * r.visitors / max) + '%'; g.style.width = (100 * r.went_deep / max) + '%';
       tr.append(a, g);
-      var v = el('span', 'val'); v.append(el('b', '', fmt.format(r.visitors)), document.createTextNode(' visitors · ' + fmt.format(r.went_deep) + ' read a program'));
+      var v = el('span', 'val'); v.append(el('b', '', fmt.format(r.visitors)), document.createTextNode(' visitors · ' + fmt.format(r.went_deep) + ' read a case study'));
       row.append(el('span', 'name', r.post), tr, v); li.appendChild(row);
-    });
-
-    var gp = $('g-prog'); gp.replaceChildren();
-    d.programs.forEach(function (r) {
-      var f = el('div', 'fig');
-      f.append(el('span', 'label', r.program), el('span', 'num s', fmt.format(r.readers)), el('span', 'cap', 'readers · ' + fmt.format(r.reached_out) + ' reached out'));
-      gp.appendChild(f);
     });
 
     var fp = $('f-path'); fp.replaceChildren();
